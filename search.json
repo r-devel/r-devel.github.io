@@ -93,44 +93,44 @@
   {
     "objectID": "events/r-dev-days/index.html",
     "href": "events/r-dev-days/index.html",
-    "title": "R Dev Days/Sprints",
+    "title": "R Dev Days/R Project Sprints",
     "section": "",
     "text": "R Dev Days are short hybrid events - usually over one day, or linked sessions over consecutive days - for novice and experienced contributors to work collaboratively on contributions to base R. They are usually held as satellites to R conferences.\nR Project Sprints are longer in-person events - usually three days, that allow time to work on more substantial tasks and explore ideas through group discussions. Remote participants may be accommodated in exceptional circumstances.\nThese events have the support of the R Core Team and will have R Core Developers participating directly."
   },
   {
     "objectID": "events/r-dev-days/index.html#upcoming-events",
     "href": "events/r-dev-days/index.html#upcoming-events",
-    "title": "R Dev Days/Sprints",
+    "title": "R Dev Days/R Project Sprints",
     "section": "Upcoming events",
-    "text": "Upcoming events\nThese are the planned events for 2026.\n\nLinks go to the registration/application page. \n\nSatellite events\n\n\n\nSatellite to\nWhere\nDate\nDeadline\n\n\n\n\nRencontres R (16-18 June)\nNantes, France\nFri 19 June\nFri 29 May\n\n\nCascadiaR (26-27 June)\nPortland, USA\nFri 26 June\nFri 12 June\n\n\nuseR! 2026 (6-9 July)\nWarsaw, Poland\nFri 10 July\nFri 24 April\n\n\n\n\n\nStand-alone events\n\n\n\nEvent\nWhere\nDate\nDeadline\n\n\n\n\nR Project Sprint 2026\nBirmingham, UK\n1-3 September\nFri 8 May"
+    "text": "Upcoming events\nThese are the planned events for 2027.\n\nLinks to registration/application pages for these events will be added when available.  \n\nSatellite events\n\n\n\n\n\n\n\n\n\nSatellite to\nWhere\nWhen\nDeadline\n\n\n\n\nRencontres R (16-18 June)\nMontpellier, France\nTBD\nTBA\n\n\nCascadiaR (25-26 June)\nSeattle, USA\nFri 25 June\nTBA\n\n\nuseR! 2027 (20-23 July)\nSantiago, Chile\nMon 19 July\nTBA\n\n\n\n\n\nStand-alone events\n\n\n\nEvent\nWhere\nWhen\nDeadline\n\n\n\n\nR Project Sprint 2027\nBoston, USA\nWeek of 12 April\nFri 4 Dec"
   },
   {
     "objectID": "events/r-dev-days/index.html#what-happens-at-an-r-dev-daysprint",
     "href": "events/r-dev-days/index.html#what-happens-at-an-r-dev-daysprint",
-    "title": "R Dev Days/Sprints",
+    "title": "R Dev Days/R Project Sprints",
     "section": "What happens at an R Dev Day/Sprint?",
     "text": "What happens at an R Dev Day/Sprint?\nTasks are prepared in the run-up to the event, but commonly include:\n\nReviewing, analysing and fixing code or documentation bugs reported on R’s Bugzilla.\nContributing to message translations via Weblate.\n\nTasks may also relate to contributor infrastructure, such as the R Dev Guide and the R Dev Container.\nSprint tasks require deeper work and there is more scope for working on wishlist items on Bugzilla or other enhancements to R."
   },
   {
     "objectID": "events/r-dev-days/index.html#who-can-take-part",
     "href": "events/r-dev-days/index.html#who-can-take-part",
-    "title": "R Dev Days/Sprints",
+    "title": "R Dev Days/R Project Sprints",
     "section": "Who can take part?",
     "text": "Who can take part?\nSome events have open registration, whilst others have an application process to ensure a balance of experience levels over limited places.\nR Dev Days are usually run as satellite events to a conference, with registration/application open to people outside the conference.\nThe main criteria for participation is a good knowledge of R programming and a keen interest in contributing, as we hope participants continue to contribute after the event."
   },
   {
     "objectID": "events/r-dev-days/index.html#how-much-does-it-cost",
     "href": "events/r-dev-days/index.html#how-much-does-it-cost",
-    "title": "R Dev Days/Sprints",
+    "title": "R Dev Days/R Project Sprints",
     "section": "How much does it cost?",
     "text": "How much does it cost?\nR Dev Days/Sprints are free to attend and we are often able to provide catering to participants. We will advertise when additional support is available (e.g. through scholarships to the associated conference).\nEach event will have a ticket site or web page with more information - see the Upcoming events section or the calendar on the R Contributor Events Page."
   },
   {
-    "objectID": "events/r-dev-days/index.html#past-r-dev-days",
-    "href": "events/r-dev-days/index.html#past-r-dev-days",
-    "title": "R Dev Days/Sprints",
-    "section": "Past R Dev Days",
-    "text": "Past R Dev Days\n2025\nRencontresR 2025 (report)\nuseR 2025 (report)\nRSECon25 (report)\nSIP2025 (report)\nAustralia 2025 (Melbourne / Perth / Brisbane / Virtual) (report)\nNew Zealand 2025 (Auckland / Virtual (report)\n2024\nImperial 2024 (satellite to London satRday) (report)\nPLUS 2024 (satellite to useR! 2024) (report)\nHutch 2024 (satllite to posit::conf(2024)) (report)\nSIP 2024 (report)\nRSECon 2024 (report)\nLatinR 2024 (virtual) (report)"
+    "objectID": "events/r-dev-days/index.html#past-r-dev-daysr-project-sprints",
+    "href": "events/r-dev-days/index.html#past-r-dev-daysr-project-sprints",
+    "title": "R Dev Days/R Project Sprints",
+    "section": "Past R Dev Days/R Project Sprints",
+    "text": "Past R Dev Days/R Project Sprints\n2026\nRencontres R 2026 (report)\nCascadiaR 2026 (report)\nuseR! 2026 (report)\nR Project Sprint 2026 (report pending)\n2025\nRencontresR 2025 (report)\nuseR 2025 (report)\nRSECon25 (report)\nSIP2025 (report)\nAustralia 2025 (Melbourne / Perth / Brisbane / Virtual) (report)\nNew Zealand 2025 (Auckland / Virtual (report)\n2024\nImperial 2024 (satellite to London satRday) (report)\nPLUS 2024 (satellite to useR! 2024) (report)\nHutch 2024 (satllite to posit::conf(2024)) (report)\nSIP 2024 (report)\nRSECon 2024 (report)\nLatinR 2024 (virtual) (report)\n2023\nR Project Sprint 2023 (report)"
   },
   {
     "objectID": "events/index.html",
